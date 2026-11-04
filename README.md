@@ -36,8 +36,8 @@ I'm a passionate developer who loves creating innovative solutions and exploring
 ## 📈 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#754](https://github.com/ory/k8s/pull/754#issuecomment-5707777925) in [ory/k8s](https://github.com/ory/k8s)
-2. 🗣 Commented on [#4372](https://github.com/remotion-dev/remotion/issues/4372#issuecomment-5237766491) in [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
+1. ℹ️ Labeled issue [#7238](https://github.com/external-secrets/external-secrets/issues/7238) in [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets)
+2. ❗ Opened issue [#7238](https://github.com/external-secrets/external-secrets/issues/7238) in [external-secrets/external-secrets](https://github.com/external-secrets/external-secrets)
 3. 🗣 Commented on [#14](https://github.com/yo-ga/remotion-lambda-cdk/pull/14#issuecomment-5130838612) in [yo-ga/remotion-lambda-cdk](https://github.com/yo-ga/remotion-lambda-cdk)
 4. ℹ️ Labeled issue [#13](https://github.com/yo-ga/remotion-lambda-cdk/issues/13) in [yo-ga/remotion-lambda-cdk](https://github.com/yo-ga/remotion-lambda-cdk)
 <!--END_SECTION:activity-->
